@@ -1,6 +1,10 @@
 # OpenGuidePlatform adoption
 
-## Current installation: v2.2.0-Preview.1
+## Current installation: stable OGP v2.2.2
+
+The coordinated updater selects published stable OGP `v2.2.2`, source `e9c41e08a8536f7374877e89c58a799ddaf8855f`, with platform ring `production`. Its full Linux release pipeline passed before adoption. Site delivery environments remain independent of the platform ring. Preview OGP requires explicit, exact, expiring operator approval for temporary testing; production rejects previews. See the task PR for consumer build and hosted verification evidence.
+
+## Historical attribution adoption: v2.2.0-Preview.1
 
 On 2026-11-27 the coordinated Update workflow selected OGP `v2.2.0-Preview.1`, source `e3a623c0926095eb14968075b43f364103c61cc6`, with platform ring `preview`. The installation record, native Hugo dependency and both workflow callers select that release. Site delivery destinations and publication exclusions are unchanged; the platform ring does not determine the site deployment ring.
 

@@ -70,5 +70,5 @@
 
 {{ define "footer" }}
 {{ $copy := partial "ux/copy.html" . }}
-<footer class="kg-footer"><div class="kg-shell"><a href="{{ .RelPermalink }}">Kanban Guides</a><nav aria-label="{{ $copy.ui.footer }}"><button type="button" data-dialog="kg-about">{{ $copy.ui.about }}</button><button type="button" data-dialog="kg-contributors">{{ i18n "contributors_label" }}</button><a href="{{ .Site.Params.githubUrl }}">GitHub</a></nav></div></footer>
+<footer class="kg-footer"><div class="kg-shell"><a href="{{ .RelPermalink }}">Kanban Guides</a><nav aria-label="{{ $copy.ui.footer }}"><button type="button" data-dialog="kg-about">{{ $copy.ui.about }}</button><button type="button" data-dialog="kg-contributors">{{ i18n "contributors_label" }}</button><a href="{{ .Site.Params.githubUrl }}">GitHub</a></nav></div><div class="kg-shell"><p>{{ partial "components/site-build-credit.html" . }}</p></div></footer>
 {{ end }}
