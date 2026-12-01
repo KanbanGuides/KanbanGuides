@@ -51,7 +51,7 @@ Making Kanban knowledge accessible globally is essential.
 
 ## How to Contribute
 
-Start with the [shared OGP contributor guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.2/system/OpenGuidePlatform.Agents.Integration/contributor-guide/README.md) for plain-English explanations, diagrams and task instructions. For Kanban-specific translation decisions, read [site translation guidance](./docs/translations.md).
+Start with the [shared OGP contributor guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.3/system/OpenGuidePlatform.Agents.Integration/contributor-guide/README.md) for plain-English explanations, diagrams and task instructions. For Kanban-specific translation decisions, read [site translation guidance](./docs/translations.md).
 
 ### Content Contributors
 
@@ -75,7 +75,7 @@ Contributions include:
 **Guidance:**
 
 - [Documentation Overview](./docs/README.md)
-- [Shared setup guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.2/system/OpenGuidePlatform.Agents.Integration/contributor-guide/setup.md)
+- [Shared setup guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.3/system/OpenGuidePlatform.Agents.Integration/contributor-guide/setup.md)
 - [Contributing Guidelines](./docs/contributing.md)
 
 ## About the Authors
@@ -115,7 +115,7 @@ Run these commands from the repository root:
 
 The installed release is recorded in `.OpenGuidePlatform/installation.json`; updates belong on a review branch. Prepare selects one site ring using GitVersion; CI builds, validates and deploys that ring. PRs select canary, and the current main-branch configuration selects preview. The separate production command above validates production locally without deploying it. Windows requires symbolic-link support and `git config --global core.symlinks true` before cloning.
 
-The current platform selection is `v2.2.2` with ring `production` in `.OpenGuidePlatform/settings.yaml`. The installation records OGP `v2.2.2` in `.OpenGuidePlatform/installation.json`; use the shared instructions matching that release. `Update` refreshes the installed adapters and recorded release using that selection. Site deployment rings remain independent of the platform ring. Edit user settings in `settings.yaml`; do not edit the generated installation record.
+The current platform selection is `v2.2.3` with ring `production` in `.OpenGuidePlatform/settings.yaml`. The installation records OGP `v2.2.3` in `.OpenGuidePlatform/installation.json`; use the shared instructions matching that release. `Update` refreshes the installed adapters and recorded release using that selection. Site deployment rings remain independent of the platform ring. Edit user settings in `settings.yaml`; do not edit the generated installation record.
 
 Guide attribution lives beside each guide in `site/content/<guide>/data/contributors.yml` and `translators.<language>.yml`. Edition associations, translation teams and supplied PDFs are preserved. See [contributor attribution](docs/maintainer.md#contributor-attribution) for the layout and [current adoption evidence](docs/open-guide-platform-adoption.md) for verification. This stable package selection is separate from production promotion.
 
