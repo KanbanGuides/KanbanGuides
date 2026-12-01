@@ -1,15 +1,15 @@
-platform:
-  version: v2.2.1
-  ring: production
 delivery:
-  preview:
-    environment: preview
-    url: https://red-pond-0d8225910-preview.centralus.2.azurestaticapps.net/
-  canary:
-    environment: '{pr}'
-    url: https://red-pond-0d8225910-{pr}.centralus.2.azurestaticapps.net/
   production:
     environment: ""
     url: https://kanbanguides.org/
+  canary:
+    environment: '{pr}'
+    url: https://red-pond-0d8225910-{pr}.centralus.2.azurestaticapps.net/
+  preview:
+    environment: preview
+    url: https://red-pond-0d8225910-preview.centralus.2.azurestaticapps.net/
+platform:
+  version: v2.2.2
+  ring: production
 site:
   source: site
